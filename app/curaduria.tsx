@@ -41,15 +41,13 @@ const Curaduria = ({ text }: { text: Text[] }) => {
   if (loading) return <Loader />;
 
   return (
-    <div className="flex flex-col gap-y-4 border-foreground border-t">
-      <Container>
-        <div className="md:pl-14 ">
-          <h2 className="text-xl font-extrabold">Curaduría</h2>
-          <p className="whitespace-break-spaces leading-snug">{text[6].text}</p>
-        </div>
+    <div className="flex flex-col gap-y-4 mb-8">
+      <div className="md:pl-14 ">
+        <h2 className="text-xl font-extrabold">Curaduría</h2>
+        <p className="whitespace-break-spaces leading-snug">{text[6].text}</p>
+      </div>
 
-        <Galeria data={data} />
-      </Container>
+      <Galeria data={data} />
     </div>
   );
 };

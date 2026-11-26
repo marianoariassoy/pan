@@ -12,7 +12,7 @@ const Artistas = ({ text }: { text: Data[] }) => {
     <section className="bg-green scroll-m-20" id="artistas">
       <Container>
         <div>
-          <h1 className="text-2xl md:text-5xl font-bold text-red mb-4">
+          <h1 className="text-2xl md:text-5xl font-bold text-red mb-8">
             Artistas
           </h1>
           <p className="md:pl-14 whitespace-break-spaces leading-snug">
@@ -20,9 +20,9 @@ const Artistas = ({ text }: { text: Data[] }) => {
           </p>
         </div>
 
-        <Galeria />
+        {text[6].text && <Curaduria text={text} />}
 
-        <Curaduria text={text} />
+        <Galeria />
       </Container>
     </section>
   );

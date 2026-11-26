@@ -43,7 +43,7 @@ const Coleccionar = ({ text }: { text: Text[] }) => {
   return (
     <section className="scroll-m-20" id="coleccionar">
       <Container>
-        <h1 className="text-2xl md:text-5xl font-bold text-red">
+        <h1 className="text-2xl md:text-5xl font-bold text-red mb-4">
           Coleccionar Arte
         </h1>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">

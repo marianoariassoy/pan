@@ -39,7 +39,7 @@ export default function Hero() {
   if (loading) return <Loader />;
 
   const indicators = (index = 0) => (
-    <div className="indicator text-base cursor-pointer hover:underline -translate-y-2">
+    <div className="indicator cursor-pointer text-green hover:bg-black/70 transition-all -translate-y-4 font-medium w-6 h-6 rounded-full bg-black/30 flex justify-center items-center text-sm">
       {index + 1}
     </div>
   );

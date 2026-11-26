@@ -37,6 +37,12 @@ export default function Hero() {
 
   if (data.length === 0) return null;
 
+  const indicators = (index = 0) => (
+    <div className="  indicator cursor-pointer text-white hover:bg-black/70 transition-all font-medium w-6 h-6 rounded-full bg-brown-dark flex justify-center items-center text-sm">
+      {index + 1}
+    </div>
+  );
+
   return (
     <section>
       {loading ? (
@@ -49,12 +55,12 @@ export default function Hero() {
           infinite={true}
           transitionDuration={500}
           arrows={true}
-          indicators={false}
+          indicators={indicators}
           prevArrow={
-            <span className="absolute top-120 hover:text-brown text-white transition-opacity duration-200 fa-solid fa-chevron-left z-50 ml-2"></span>
+            <span className="absolute -translate-x-2  -bottom-12 hover:text-brown text-brown-dark ransition-opacity duration-200 fa-solid fa-chevron-left z-50"></span>
           }
           nextArrow={
-            <span className="absolute top-120 left-8 hover:text-brown text-white transition-opacity duration-200 fa-solid fa-chevron-right"></span>
+            <span className="absolute -bottom-12 left-6 hover:text-brown text-brown-dark transition-opacity duration-200 fa-solid fa-chevron-right"></span>
           }
         >
           {data.map((item, index) => (

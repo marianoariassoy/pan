@@ -41,7 +41,7 @@ const Libro = ({ data }: { data: ItemLibro }) => {
       <div className="flex flex-col-reverse md:flex-row justify-between gap-4 mt-4">
         <div className="flex gap-4 text-base text-red md:w-4/5">
           <div className="w-12 md:w-24 h-2 bg-red translate-y-1 text-medium shrink-0" />
-          <p className="whitespace-break-spaces leading-snug text-base">
+          <p className="whitespace-break-spaces leading-snug text-base font-medium">
             {data.text}
           </p>
         </div>
