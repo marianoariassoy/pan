@@ -19,15 +19,7 @@ const Contacto = () => {
             </a>
             <Social />
           </div>
-          <div className="flex flex-col gap-y-4 flex-1">
-            <div>
-              <h2 className="font-medium">¡HABLEMOS!</h2>
-              <p className="font-medium">
-                Envianos un mensaje y nos pondremos en contacto a la brevedad.
-              </p>
-            </div>
-            <Form />
-          </div>
+          <Form />
         </div>
       </Container>
     </section>

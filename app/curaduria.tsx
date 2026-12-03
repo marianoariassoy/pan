@@ -20,7 +20,7 @@ type Text = {
 const Curaduria = ({ text }: { text: Text[] }) => {
   const [data, setData] = useState<Data[]>([]);
   const [loading, setLoading] = useState(true);
-  const apiURL = "https://marianoarias.soy/works/pan/api/curaduria";
+  const apiURL = "https://comunidadpan.com/backend/api/curaduria";
 
   useEffect(() => {
     async function getData() {

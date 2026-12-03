@@ -16,7 +16,7 @@ interface data {
 export default function Hero() {
   const [data, setData] = useState<data[]>([]);
   const [loading, setLoading] = useState(true);
-  const apiURL = "https://marianoarias.soy/works/pan/api/artistas";
+  const apiURL = "https://comunidadpan.com/backend/api/artistas";
 
   console.log(data);
 

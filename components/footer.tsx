@@ -11,7 +11,7 @@ type data = {
 const Footer = () => {
   const [data, setData] = useState<data[]>([]);
   const [loading, setLoading] = useState(true);
-  const apiURL = "https://marianoarias.soy/works/pan/api/logos";
+  const apiURL = "https://comunidadpan.com/backend/api/logos";
 
   useEffect(() => {
     async function getData() {

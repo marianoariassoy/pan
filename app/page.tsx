@@ -19,7 +19,7 @@ type Data = {
 const Page = () => {
   const [data, setData] = useState<Data[]>([]);
   const [loading, setLoading] = useState(true);
-  const apiURL = "https://marianoarias.soy/works/pan/api/textos";
+  const apiURL = "https://comunidadpan.com/backend/api/textos";
 
   useEffect(() => {
     async function getData() {

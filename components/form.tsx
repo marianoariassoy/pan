@@ -35,14 +35,16 @@ const Form = () => {
   const onSubmit: SubmitHandler<Form> = async (data) => {
     setSending(true);
     const sender = {
-      to: "",
-      from: " ",
+      from: "no-reply@comunidadpan.com",
       from_name: "Pan. Arte Contemporáneo",
       subject: "Contacto",
     };
 
     try {
-      const response = await axios.post(" ", { ...data, ...sender });
+      const response = await axios.post(
+        "https://comunidadpan.com/backend/send-email.php",
+        { ...data, ...sender },
+      );
       if (response?.data?.error) {
         setError(response.data.message);
         setSending(false);
@@ -66,7 +68,7 @@ const Form = () => {
   if (sended) {
     return (
       <section>
-        <p className="text-center pb-8 text-white text-3xl">
+        <p className="pb-8 text-white text-2xl">
           ¡Gracias por contactarte! <br />
           Te responderemos lo antes posible.
         </p>
@@ -79,6 +81,12 @@ const Form = () => {
       onSubmit={handleSubmit(onSubmit)}
       className="flex flex-col gap-y-2 w-full text-base"
     >
+      <div>
+        <h2 className="font-medium">¡HABLEMOS!</h2>
+        <p className="font-medium">
+          Envianos un mensaje y nos pondremos en contacto a la brevedad.
+        </p>
+      </div>
       <div className="flex gap-2 justify-between">
         <div className="w-full">
           <input
