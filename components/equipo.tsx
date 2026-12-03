@@ -14,7 +14,7 @@ type Data = {
 export default function Equipo() {
   const [data, setData] = useState<Data[]>([]);
   const [loading, setLoading] = useState(true);
-  const apiURL = "https://comunidadpan.com/backend/api/equipo";
+  const apiURL = "https://stage.comunidadpan.com/api/equipo";
 
   useEffect(() => {
     async function getData() {

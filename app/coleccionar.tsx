@@ -20,7 +20,7 @@ type Text = {
 const Coleccionar = ({ text }: { text: Text[] }) => {
   const [data, setData] = useState<Data[]>([]);
   const [loading, setLoading] = useState(true);
-  const apiURL = "https://comunidadpan.com/backend/api/coleccionar";
+  const apiURL = "https://stage.comunidadpan.com/api/coleccionar";
 
   useEffect(() => {
     async function getData() {

@@ -69,7 +69,7 @@ type data = {
 export default function StatsStrip() {
   const [data, setData] = useState<data[]>([]);
   const [loading, setLoading] = useState(true);
-  const apiURL = "https://comunidadpan.com/backend/api/evolucion";
+  const apiURL = "https://stage.comunidadpan.com/api/evolucion";
 
   useEffect(() => {
     async function getData() {

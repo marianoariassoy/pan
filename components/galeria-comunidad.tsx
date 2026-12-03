@@ -17,7 +17,7 @@ interface data {
 export default function Hero() {
   const [data, setData] = useState<data[]>([]);
   const [loading, setLoading] = useState(true);
-  const apiURL = "https://comunidadpan.com/backend/api/comunidad";
+  const apiURL = "https://stage.comunidadpan.com/api/comunidad";
 
   useEffect(() => {
     async function getData() {

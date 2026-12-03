@@ -42,7 +42,7 @@ const Form = () => {
 
     try {
       const response = await axios.post(
-        "https://comunidadpan.com/backend/send-email.php",
+        "https://stage.comunidadpan.com/send-email.php",
         { ...data, ...sender },
       );
       if (response?.data?.error) {

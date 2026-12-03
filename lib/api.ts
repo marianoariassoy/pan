@@ -1,4 +1,4 @@
-const API_URL = "https://comunidadpan.com/backend/api";
+const API_URL = "https://stage.comunidadpan.com/api";
 
 export async function getTexts() {
   const res = await fetch(`${API_URL}/textos`, {

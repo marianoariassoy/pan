@@ -22,7 +22,7 @@ type Data = {
 const Libros = () => {
   const [data, setData] = useState<Data[]>([]);
   const [loading, setLoading] = useState(true);
-  const apiURL = "https://comunidadpan.com/backend/api/libros";
+  const apiURL = "https://stage.comunidadpan.com/api/libros";
 
   useEffect(() => {
     async function getData() {
