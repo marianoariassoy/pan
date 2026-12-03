@@ -2,6 +2,7 @@ import Container from "@/components/container";
 import Volver from "@/components/volver";
 import { getDataBySlug } from "@/lib/api";
 import { Suspense } from "react";
+import Loader from "@/components/loading";
 
 interface PageProps {
   params: Promise<{
@@ -59,11 +60,7 @@ export default function Page({ params }: PageProps) {
         </h1>
 
         {/* 3. Envolvemos el componente que usa params/fetch dentro de Suspense */}
-        <Suspense
-          fallback={
-            <p className="text-gray-500">Cargando información del equipo...</p>
-          }
-        >
+        <Suspense fallback={<Loader />}>
           <TeamMemberContent params={params} />
         </Suspense>
       </Container>
