@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/header";
 import Footer from "@/components/footer";
 import { Suspense } from "react";
+import AnalyticsProvider from "@/components/AnalyticsProvider";
 
 const fonts = localFont({
   src: [
@@ -53,6 +54,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />
+          <AnalyticsProvider />
         </Suspense>
       </body>
     </html>
